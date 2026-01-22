@@ -1,0 +1,368 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+(.venv) PS C:\Users\Administrator\PycharmProjects\PythonProject4> npm install
+npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+npm warn deprecated rimraf@2.7.1: Rimraf versions prior to v4 are no longer supported
+
+added 116 packages, and audited 117 packages in 5s
+
+16 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+(.venv) PS C:\Users\Administrator\PycharmProjects\PythonProject4> cp .env.example .env                                        
+(.venv) PS C:\Users\Administrator\PycharmProjects\PythonProject4> npm start  
+
+> mexc-copytrader@2.0.0 start
+> ts-node src/bot.ts
+
+?? Iao aeeaoioia aey eieoeaeecaoee
+[2026-01-21T07:56:31.796Z] [Iniiaa] ? Ioeaea iieo?aiey aaeaina TypeError: this.client.getAccountAssets is not a function
+    at MexcClientWrapper.getBalance (C:\Users\Administrator\PycharmProjects\PythonProject4\src\mexc\client.ts:71:51)                                                                                                                
+    at showAccountBalance (C:\Users\Administrator\PycharmProjects\PythonProject4\src\telegram\handlers\accounts.ts:423:32)                                                                                                          
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\src\bot.ts:359:3
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+[2026-01-21T07:56:34.841Z] [Iniiaa] ? Ioeaea iieo?aiey aaeaina TypeError: this.client.getAccountAssets is not a function
+    at MexcClientWrapper.getBalance (C:\Users\Administrator\PycharmProjects\PythonProject4\src\mexc\client.ts:71:51)                                                                                                                
+    at showAccountBalance (C:\Users\Administrator\PycharmProjects\PythonProject4\src\telegram\handlers\accounts.ts:423:32)                                                                                                          
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\src\bot.ts:359:3
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+[2026-01-21T07:59:16.614Z] [Iniiaa] ? Ioeaea iieo?aiey aaeaina TypeError: this.client.getAccountAssets is not a function
+    at MexcClientWrapper.getBalance (C:\Users\Administrator\PycharmProjects\PythonProject4\src\mexc\client.ts:71:51)                                                                                                                
+    at showAccountBalance (C:\Users\Administrator\PycharmProjects\PythonProject4\src\telegram\handlers\accounts.ts:423:32)                                                                                                          
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\src\bot.ts:359:3
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+Unhandled error while processing {
+  update_id: 54367236,
+  message: {
+    message_id: 582,
+    from: {
+      id: 630046207,
+      is_bot: false,
+      first_name: 'Qfwgahsubejsjsbsj',
+      username: 'onlinegggabapen20',
+      language_code: 'ru',
+      is_premium: true                                                                                                                                                                                                              
+    },
+    chat: {
+      id: 630046207,
+      first_name: 'Qfwgahsubejsjsbsj',
+      username: 'onlinegggabapen20',
+      type: 'private'                                                                                                                                                                                                               
+    },
+    date: 1768982493,
+    text: '/cl ETH 2966.73',
+    entities: [ [Object] ]
+  }
+}
+? Ioeaea caionea aioa: TelegramError: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 57
+    at Telegram.callApi (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\core\network\client.js:315:19)                                                                                             
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async handleClosePositionCommand (C:\Users\Administrator\PycharmProjects\PythonProject4\src\telegram\handlers\trading.ts:192:20)                                                                                             
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\src\bot.ts:243:3
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21 {
+  response: {
+    ok: false,
+    error_code: 400,
+    description: "Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 57"                                                                                                                       
+  },
+  on: {
+    method: 'sendMessage',
+    payload: {
+      chat_id: 630046207,
+      message_thread_id: undefined,
+      parse_mode: 'Markdown',
+      text: '? *Cae?uoea iiceoee*\n' +
+        '\n' +
+        '?? Ia?a: ETH_USDT\n' +
+        '?? Oaia: $2966.73\n' +
+        '\n' +
+        '? Cae?uoea ia anao aeeaoioao...'                                                                                                                                                                                           
+    }
+  }
+}
+(.venv) PS C:\Users\Administrator\PycharmProjects\PythonProject4> npm start
+
+> mexc-copytrader@2.0.0 start
+> ts-node src/bot.ts
+
+?? Eieoeaeecaoey 1 aeeaoioia...
+? Iniiaa: eieoeaeece?iaai
+? Eieoeaeece?iaaii eeeaioia: 1
+[2026-01-21T08:13:08.185Z] [Iniiaa] ? Ia oaaeinu iieo?eou IP ?a?ac proxy AxiosError: read ECONNRESET
+    at AxiosError.from (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\axios\lib\core\AxiosError.js:96:14)                                                                                                      
+    at RedirectableRequest.handleRequestError (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\axios\lib\adapters\http.js:817:25)                                                                                
+    at RedirectableRequest.emit (node:events:520:35)
+    at RedirectableRequest.emit (node:domain:489:12)
+    at ClientRequest.eventHandlers.<computed> (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\follow-redirects\index.js:49:24)                                                                                  
+    at ClientRequest.emit (node:events:508:28)
+    at ClientRequest.emit (node:domain:489:12)
+    at emitErrorEvent (node:_http_client:108:11)
+    at _destroy (node:_http_client:962:9)
+    at onSocketNT (node:_http_client:982:5)
+    at Axios.request (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\axios\lib\core\Axios.js:45:41)                                                                                                             
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async MexcClientWrapper.checkProxyIp (C:\Users\Administrator\PycharmProjects\PythonProject4\src\mexc\client.ts:52:20) {
+  syscall: 'read',
+  code: 'ECONNRESET',
+  errno: -4077,
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false                                                                                                                                                                                                    
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [ [Function: transformRequest] ],
+    transformResponse: [ [Function: transformResponse] ],
+    timeout: 5000,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: { FormData: [Function], Blob: [class Blob] },
+    validateStatus: [Function: validateStatus],
+    headers: Object [AxiosHeaders] {
+      Accept: 'application/json, text/plain, */*',
+      'Content-Type': undefined,
+      'User-Agent': 'axios/1.13.2',
+      'Accept-Encoding': 'gzip, compress, deflate, br'                                                                                                                                                                              
+    },
+    httpAgent: HttpsProxyAgent {
+      _events: [Object: null prototype],
+      _eventsCount: 2,
+      _maxListeners: undefined,
+      options: [Object],
+      requests: [Object: null prototype] {},
+      sockets: [Object: null prototype],
+      freeSockets: [Object: null prototype] {},
+      keepAliveMsecs: 1000,
+      keepAlive: false,
+      maxSockets: Infinity,
+      maxFreeSockets: 256,
+      scheduling: 'lifo',
+      maxTotalSockets: Infinity,
+      totalSocketCount: 0,
+      agentKeepAliveTimeoutBuffer: 1000,
+      proxy: URL {},
+      proxyHeaders: {},
+      connectOpts: [Object],
+      Symbol(shapeMode): false,
+      Symbol(kCapture): false,
+      Symbol(AgentBaseInternalState): {}
+    },
+    httpsAgent: HttpsProxyAgent {
+      _events: [Object: null prototype],
+      _eventsCount: 2,
+      _maxListeners: undefined,
+      options: [Object],
+      requests: [Object: null prototype] {},
+      sockets: [Object: null prototype],
+      freeSockets: [Object: null prototype] {},
+      keepAliveMsecs: 1000,
+      keepAlive: false,
+      maxSockets: Infinity,
+      maxFreeSockets: 256,
+      scheduling: 'lifo',
+      maxTotalSockets: Infinity,
+      totalSocketCount: 0,
+      agentKeepAliveTimeoutBuffer: 1000,
+      proxy: URL {},
+      proxyHeaders: {},
+      connectOpts: [Object],
+      Symbol(shapeMode): false,
+      Symbol(kCapture): false,
+      Symbol(AgentBaseInternalState): {}
+    },
+    method: 'get',
+    url: 'https://api.ipify.org?format=json',
+    allowAbsoluteUrls: true,
+    data: undefined                                                                                                                                                                                                                 
+  },
+  request: <ref *1> Writable {
+    _events: {
+      close: undefined,
+      error: [Function: handleRequestError],
+      prefinish: undefined,
+      finish: undefined,
+      drain: undefined,
+      response: [Function: handleResponse],
+      socket: [Array],
+      timeout: undefined,
+      abort: undefined                                                                                                                                                                                                              
+    },
+    _writableState: WritableState {
+      highWaterMark: 16384,
+      length: 0,
+      corked: 0,
+      onwrite: [Function: bound onwrite],
+      writelen: 0,
+      bufferedIndex: 0,
+      pendingcb: 0,
+      Symbol(kState): 17580812,
+      Symbol(kBufferedValue): null
+    },
+    _maxListeners: undefined,
+    _options: {
+      maxRedirects: 21,
+      maxBodyLength: Infinity,
+      protocol: 'https:',
+      path: '/?format=json',
+      method: 'GET',
+      headers: [Object: null prototype],
+      agents: [Object],
+      auth: undefined,
+      family: undefined,
+      beforeRedirect: [Function: dispatchBeforeRedirect],
+      beforeRedirects: [Object],
+      http2Options: undefined,
+      hostname: 'api.ipify.org',
+      port: '',
+      agent: [HttpsProxyAgent],
+      nativeProtocols: [Object],
+      pathname: '/',
+      search: '?format=json'                                                                                                                                                                                                        
+    },
+    _ended: true,
+    _ending: true,
+    _redirectCount: 0,
+    _redirects: [],
+    _requestBodyLength: 0,
+    _requestBodyBuffers: [],
+    _eventsCount: 3,
+    _onNativeResponse: [Function (anonymous)],
+    _currentRequest: ClientRequest {
+      _events: [Object: null prototype],
+      _eventsCount: 7,
+      _maxListeners: undefined,
+      outputData: [Array],
+      outputSize: 185,
+      writable: true,
+      destroyed: true,
+      _last: true,
+      chunkedEncoding: false,
+      shouldKeepAlive: false,
+      maxRequestsOnConnectionReached: false,
+      _defaultKeepAlive: true,
+      useChunkedEncodingByDefault: false,
+      sendDate: false,
+      _removedConnection: false,
+      _removedContLen: false,
+      _removedTE: false,
+      strictContentLength: false,
+      _contentLength: 0,
+      _hasBody: true,
+      _trailer: '',
+      finished: true,
+      _headerSent: true,
+      _closed: true,
+      _header: 'GET /?format=json HTTP/1.1\r\n' +
+        'Accept: application/json, text/plain, */*\r\n' +
+        'User-Agent: axios/1.13.2\r\n' +
+        'Accept-Encoding: gzip, compress, deflate, br\r\n' +
+        'Host: api.ipify.org\r\n' +
+        'Connection: close\r\n' +
+        '\r\n',
+      _keepAliveTimeout: 0,
+      _onPendingData: [Function: nop],
+      agent: [HttpsProxyAgent],
+      socketPath: undefined,
+      method: 'GET',
+      maxHeaderSize: undefined,
+      insecureHTTPParser: undefined,
+      joinDuplicateHeaders: undefined,
+      path: '/?format=json',
+      _ended: false,
+      res: null,
+      aborted: false,
+      timeoutCb: null,
+      upgradeOrConnect: false,
+      parser: null,
+      maxHeadersCount: null,
+      reusedSocket: false,
+      host: 'api.ipify.org',
+      protocol: 'https:',
+      _redirectable: [Circular *1],
+      Symbol(shapeMode): false,
+      Symbol(kCapture): false,
+      Symbol(kBytesWritten): 0,
+      Symbol(kNeedDrain): false,
+      Symbol(corked): 0,
+      Symbol(kChunkedBuffer): [],
+      Symbol(kChunkedLength): 0,
+      Symbol(kSocket): null,
+      Symbol(kOutHeaders): [Object: null prototype],
+      Symbol(errored): null,
+      Symbol(kHighWaterMark): 16384,
+      Symbol(kRejectNonStandardBodyWrites): false,
+      Symbol(kUniqueHeaders): null
+    },
+    _currentUrl: 'https://api.ipify.org/?format=json',
+    Symbol(shapeMode): true,
+    Symbol(kCapture): false                                                                                                                                                                                                         
+  },
+  [cause]: Error: read ECONNRESET
+      at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -4077,
+    code: 'ECONNRESET',
+    syscall: 'read'                                                                                                                                                                                                                 
+  }
+}
+[2026-01-21T08:13:50.499Z] [Iniiaa] ? Ioeaea iieo?aiey i?aa?ia TypeError: this.client.getOpenOrders is not a function
+    at MexcClientWrapper.getOpenOrders (C:\Users\Administrator\PycharmProjects\PythonProject4\src\mexc\client.ts:133:51)                                                                                                            
+    at showAllOrders (C:\Users\Administrator\PycharmProjects\PythonProject4\src\telegram\handlers\trading.ts:572:33)                                                                                                                
+    at C:\Users\Administrator\PycharmProjects\PythonProject4\src\bot.ts:278:22
+    at C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:339:28
+    at C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:165:111
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+[2026-01-21T08:14:43.681Z] [Iniiaa] ? Ioeaea iieo?aiey aaeaina TypeError: this.client.getAccountAssets is not a function
+    at MexcClientWrapper.getBalance (C:\Users\Administrator\PycharmProjects\PythonProject4\src\mexc\client.ts:71:51)                                                                                                                
+    at showAllBalances (C:\Users\Administrator\PycharmProjects\PythonProject4\src\bot.ts:673:34)                                                                                                                                    
+    at C:\Users\Administrator\PycharmProjects\PythonProject4\src\bot.ts:283:9
+    at C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:339:28
+    at C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:165:111
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+[2026-01-21T08:14:53.695Z] [Iniiaa] ? Ioeaea iieo?aiey aaeaina TypeError: this.client.getAccountAssets is not a function
+    at MexcClientWrapper.getBalance (C:\Users\Administrator\PycharmProjects\PythonProject4\src\mexc\client.ts:71:51)                                                                                                                
+    at showAccountBalance (C:\Users\Administrator\PycharmProjects\PythonProject4\src\telegram\handlers\accounts.ts:423:32)                                                                                                          
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\src\bot.ts:359:3
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
+    at async execute (C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:518:17)                                                                                                           
+    at async C:\Users\Administrator\PycharmProjects\PythonProject4\node_modules\telegraf\lib\composer.js:519:21
